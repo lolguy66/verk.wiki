@@ -1,0 +1,2 @@
+Svo þetta er fyrsta wiki hjá mér og ég ætla víst að skrifa hér um verkefni. <br>
+Í verkefninu á ég að búa til hulstur utanum Arduino og planið mitt er að búa til kassa með opum fyrir rafmagn og svoleiðis en svo hafa tvö rennulok, eitt á toppnum til þess að geta látið víra inn á meðan hann er í því og annar að aftan til þess að taka hann út, svo langar mig að gera litla rönd inní á hliðunum til þess að geta rennt honum inn og svo að hann detti ekki út að ofan.
