@@ -1,0 +1,1 @@
+Þetta er byrjað að smella saman, ég er kominn með sliders á hliðina til að loka þessu og lokaðan kassa, ég er byrjaður aðgera slider ofaná.
