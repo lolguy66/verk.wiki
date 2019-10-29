@@ -1,1 +1,1 @@
-Þetta er byrjað að smella saman, ég er kominn með sliders á hliðina til að loka þessu og lokaðan kassa, ég er byrjaður að hanna slider ofaná.
+Þetta er byrjað að smella saman, ég er kominn með sliders á hliðina til að loka þessu og lokaðan kassa, ég er byrjaður að hanna slider ofaná. Ég ætlaði að gera myndband sem sýnir fyrri partinn af hönuninni en það eyddist.
