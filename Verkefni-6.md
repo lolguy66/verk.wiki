@@ -5,7 +5,7 @@
 Því annar lekur rafmagn í gegnum takkan og gerir allt fatlað, venjulega fer smá rafmagn í gegn en svo hrikalega lítið að ekkert gerist útaf viðnáminu en þegar það er ýtt á takkan tekur rafmagnið leiðina með minnsta viðmótið og sendir allt í gegn.
 
 # 1.3
-[youtube linkur]
+Youtube myndband er í playlistanum neðst.
 
 # 2.1
 ADC Converterin virkar þannig að hann breytir upplýsingum um magn af rafmagni (0-5v) yfir í skilaboð fyrir tölvuna (0-1023).
@@ -21,8 +21,7 @@ Baud rate er hversu hratt Arduinoinn sendir út gögn, hærra gildi þíðir að
 
 # 5.1
 
-[youtube linkur]
-
+Youtube myndband er í playlistanum neðst.
 # 5.2
 Timeout þýðir að ef arduinoinn fær ekkert inn á það löngum tíma þá defaultar gildið á 0 eða einhverja svoleiðis tölu.
 
@@ -40,7 +39,9 @@ Hertz er bara hversu oft á sekúndu t.d ljós á 0.5 hertz blikkar hverjar 2 se
 
 # Myndbönd.
 
-
-
+[Playlisti með myndböndum.](https://www.youtube.com/playlist?list=PLJ6IFsbev9py8vYk7RyIoYhhm-bEEsYHA
+ "Playlisti með myndböndum.")
 
 # Kóði.
+
+[I'm a relative reference to a repository file](../blob/master/verk/monitortakki/monitortakki.ino)
