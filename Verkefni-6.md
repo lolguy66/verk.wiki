@@ -44,9 +44,9 @@ Hertz er bara hversu oft á sekúndu t.d ljós á 0.5 hertz blikkar hverjar 2 se
 
 # Kóði.
 
-[Serial monitor takki.](../blob/master/monitortakki/monitortakki.ino)
-[Potentiometer og led.](../blob/master/potentled/potentled.ino)
-[Takki sem kveikir á ljósi.](../blob/master/takki/takki.ino)
-[Takki sem slekkur á ljósi.](../blob/master/takkiinvert/takkiinvert.ino)
-[Range sensor sem finnur lengd í cm.](../blob/master/ultrasonicsensorcm/ultrasonicsensorcm.ino)
-[Range sensor sem finnur lengd í bæði cm og in.](../blob/master/ultrasonicsensorinogcm/ultrasonicsensorinogcm.ino)
+* [Serial monitor takki.](../blob/master/monitortakki/monitortakki.ino)
+* [Potentiometer og led.](../blob/master/potentled/potentled.ino)
+* [Takki sem kveikir á ljósi.](../blob/master/takki/takki.ino)
+* [Takki sem slekkur á ljósi.](../blob/master/takkiinvert/takkiinvert.ino)
+* [Range sensor sem finnur lengd í cm.](../blob/master/ultrasonicsensorcm/ultrasonicsensorcm.ino)
+* [Range sensor sem finnur lengd í bæði cm og in.](../blob/master/ultrasonicsensorinogcm/ultrasonicsensorinogcm.ino)
