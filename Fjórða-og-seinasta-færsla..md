@@ -1,0 +1,1 @@
+Ég er búin að hanna og fínpússa flest allt, ég þurfti að laga einn sliderinn því hann rakst alltaf í arduinoinn og ég er kominn með göt fyrir rafmagn og víra, það er hægt að opna og loka boxinu og allt virkar vel, ég sendi þetta eftir nokkra daga í póstinum
