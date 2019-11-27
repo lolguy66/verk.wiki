@@ -1,0 +1,1 @@
+Þessar færslur eru oft stuttar en það er því boxið er flókið en samt einfalt, ég er akkurat núna að hanna göt í lokið sem leyfa manni að láta víra inn um þau og hafa hann tengdan í hlutii á meðan hann er í boxinu.
